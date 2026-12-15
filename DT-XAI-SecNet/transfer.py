@@ -1,5 +1,3 @@
-"""Unsupervised projection adaptation with a frozen source predictor."""
-
 import argparse, copy, itertools
 from pathlib import Path
 import torch
