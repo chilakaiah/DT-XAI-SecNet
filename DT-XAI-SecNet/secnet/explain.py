@@ -1,5 +1,3 @@
-"""Latent tree SHAP and original-channel fused explanations."""
-
 import numpy as np, pandas as pd, torch, json
 from .data import batches
 from .models import scores
