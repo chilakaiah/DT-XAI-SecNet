@@ -1,5 +1,3 @@
-"""Score ordered feature rows from a trusted saved pipeline, without labels."""
-
 import argparse
 from pathlib import Path
 import joblib, numpy as np, pandas as pd, torch
