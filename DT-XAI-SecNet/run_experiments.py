@@ -1,5 +1,3 @@
-"""Convenience wrapper for the study suite. Pass --quick for a short CPU check."""
-
 import sys
 from main import main
 
