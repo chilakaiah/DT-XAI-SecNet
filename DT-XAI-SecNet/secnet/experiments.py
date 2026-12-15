@@ -1,5 +1,3 @@
-"""Optional studies. No test labels enter fitting or model selection."""
-
 import time, itertools, copy, os
 from dataclasses import replace
 import numpy as np, pandas as pd, torch
