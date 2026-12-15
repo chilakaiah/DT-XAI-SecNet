@@ -1,5 +1,3 @@
-"""Train the two temporal heads jointly, then freeze the encoder for trees."""
-
 import copy, random
 import torch
 from torch import nn
