@@ -1,0 +1,15 @@
+{
+  "peak_fit_predict_rss_bytes": 477716480,
+  "fp_corrected": 0,
+  "fp_added": 0,
+  "mcnemar_exact": 1.0,
+  "missed": 0,
+  "mttd_seconds": 18.333333333333332,
+  "training_s": 2.8625477560017316,
+  "batch_predict_s": 0.03855136099991796,
+  "windows_per_s": 2101.093136508783,
+  "parameters": 34441,
+  "bytes": 178966,
+  "rss_bytes": 473374720,
+  "gpu_peak_bytes": 0
+}

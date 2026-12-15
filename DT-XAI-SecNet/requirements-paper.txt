@@ -1,0 +1,16 @@
+# Python 3.10.12. Install CUDA-specific torch wheel separately as appropriate.
+numpy==1.26.2
+pandas==2.1.4
+scipy==1.11.4
+scikit-learn==1.3.2
+torch==2.1.2
+xgboost==2.0.3
+shap==0.44.0
+lime==0.2.0.1
+optuna==3.5.0
+matplotlib==3.8.2
+PyYAML==6.0.1
+psutil==5.9.7
+joblib==1.3.2
+openpyxl==3.1.2
+pytest==8.2.2

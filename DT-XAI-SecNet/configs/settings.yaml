@@ -1,0 +1,56 @@
+seeds: [0, 7, 13, 21, 42, 63, 84, 101, 2024, 3407]
+fusion: {reliability: [0.5, 0.3, 0.2], confidence: [0.6, 0.4], low: 0.55, high: 0.85}
+risk: {weights: [0.40, 0.25, 0.25, 0.10], levels: [0.50, 0.70, 0.85]}
+training: {epochs: 100, batch: 64, patience: 10, delta: 0.0001, lr: 0.001, decay: 0.00001, dim: 128, trees: 300, depth: 6, eta: 0.05, leaf: 2, filters: 64, kernel: 3, hidden: 128, blocks: 4, channels: 64, tkernel: 3}
+swat:
+  classes: [Normal, Sensor manipulation, Actuator manipulation, Combined attack]
+  window: 60
+  stride: 10
+  rho: 0.2
+  arx: [5, 1.0]
+  dropout: [0.30, 0.30]
+  temperatures: [1.34, 1.27]
+  reliability: [0.912, 0.928, 0.941, 0.950]
+  gamma: 4
+  threshold: 0.47
+  states: 51
+  pairs: 26
+wadi:
+  classes: [Normal, Flow/valve manipulation, Level/sensor spoofing, Pump/actuator manipulation, Combined multi-point attack]
+  window: 120
+  stride: 20
+  rho: 0.2
+  arx: [5, 2.0]
+  dropout: [0.35, 0.30]
+  temperatures: [1.41, 1.36]
+  reliability: [0.884, 0.901, 0.918, 0.927]
+  gamma: 5
+  threshold: 0.42
+  states: 93
+  pairs: 34
+hai:
+  classes: [Normal, Sensor/measurement attack, Actuator/command attack, Set-point/control-logic attack, Combined attack]
+  window: 90
+  stride: 10
+  rho: 0.2
+  arx: [8, 1.0]
+  dropout: [0.30, 0.30]
+  temperatures: [1.29, 1.24]
+  reliability: [0.917, 0.931, 0.943, 0.951]
+  gamma: 4
+  threshold: 0.48
+  states: 59
+  pairs: 22
+edge:
+  classes: [Normal, DDoS_UDP, DDoS_ICMP, SQL_injection, Password, Vulnerability_scanner, DDoS_TCP, DDoS_HTTP, Uploading, Backdoor, Port_Scanning, XSS, Ransomware, MITM, Fingerprinting]
+  window: 10
+  stride: 5
+  rho: 0.5
+  arx: [1, 1.0]
+  dropout: [0.25, 0.20]
+  temperatures: [1.22, 1.18]
+  reliability: [0.925, 0.940, 0.944, 0.952]
+  gamma: 3
+  threshold: 0.50
+  states: 46
+  pairs: 0
