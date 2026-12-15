@@ -1,5 +1,3 @@
-"""File adapters, leakage checks, lazy windows and Eq. 20–32."""
-
 from dataclasses import dataclass
 from pathlib import Path
 import re, yaml
