@@ -1,3 +1,4 @@
+[![DOI](https://zenodo.org/badge/github/1497614882.svg)](https://doi.org/10.5281/zenodo.25234124)
 
 # DT-XAI-SecNet
 ## Digital Twin and Explainable AI-Based Cybersecurity Framework for Cyber-Physical Systems
